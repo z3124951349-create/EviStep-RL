@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 495" width="1160" height="495" role="img">
+<title>Training token counts and held-out search calls</title><rect width="1160" height="495" fill="#FFFFFF"/>
+<text x="40" y="46" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="700" fill="#162C45" text-anchor="start">When does the policy stop searching?</text>
+<text x="40" y="83" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" fill="#486077" text-anchor="start">Total tokens per global training step (thousands)</text>
+<text x="732" y="83" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" fill="#486077" text-anchor="start">HotpotQA   /   400 questions</text>
+<g id="token-curves">
+<line x1="109" x2="665" y1="376.0" y2="376.0" stroke="#DBE3E9" stroke-width="2"/>
+<text x="92" y="382.0" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#486077" text-anchor="end">0</text>
+<line x1="109" x2="665" y1="310.9" y2="310.9" stroke="#DBE3E9" stroke-width="2"/>
+<text x="92" y="316.9" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#486077" text-anchor="end">300</text>
+<line x1="109" x2="665" y1="245.8" y2="245.8" stroke="#DBE3E9" stroke-width="2"/>
+<text x="92" y="251.8" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#486077" text-anchor="end">600</text>
+<line x1="109" x2="665" y1="180.7" y2="180.7" stroke="#DBE3E9" stroke-width="2"/>
+<text x="92" y="186.7" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#486077" text-anchor="end">900</text>
+<line x1="109" x2="665" y1="115.60000000000002" y2="115.60000000000002" stroke="#DBE3E9" stroke-width="2"/>
+<text x="92" y="121.60000000000002" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#486077" text-anchor="end">1200</text>
+<text x="109" y="407" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#486077" text-anchor="middle">1</text>
+<text x="222" y="407" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#486077" text-anchor="middle">10</text>
+<text x="346" y="407" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#486077" text-anchor="middle">20</text>
+<text x="472" y="407" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#486077" text-anchor="middle">30</text>
+<text x="596" y="407" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#486077" text-anchor="middle">40</text>
+<text x="659" y="407" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#486077" text-anchor="middle">45</text>
+<polyline points="109.0,323.96 121.5,336.04 134.0,294.06 146.5,325.03 159.0,335.51 171.5,309.82 184.0,301.73 196.5,321.45 209.0,331.66 221.5,323.55 234.0,323.01 246.5,310.09 259.0,322.72 271.5,295.48 284.0,320.92 296.5,311.49 309.0,322.74 321.5,282.02 334.0,320.53 346.5,313.45 359.0,301.94 371.5,310.54 384.0,329.75 396.5,327.45 409.0,299.56 421.5,324.35 434.0,304.58 446.5,328.06 459.0,326.83 471.5,312.52 484.0,323.54 496.5,327.98 509.0,312.01 521.5,320.80 534.0,300.04 546.5,329.54 559.0,313.31 571.5,302.12 584.0,307.39 596.5,324.61 609.0,320.63 621.5,325.90 634.0,331.48 646.5,310.61 659.0,336.80" stroke="#355CAC" fill="none" stroke-width="3.4"/>
+<line x1="734" x2="773" y1="139" y2="139" stroke="#355CAC" stroke-width="5"/>
+<text x="787" y="146" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#355CAC" text-anchor="start">R1</text>
+<text x="850" y="146" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#162C45" text-anchor="start">1.66 searches / item</text>
+<text x="735" y="178" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#486077" text-anchor="start">0 forced final answers</text>
+<polyline points="109.0,327.62 121.5,336.54 134.0,306.17 146.5,324.79 159.0,332.17 171.5,320.84 184.0,306.39 196.5,312.70 209.0,323.93 221.5,291.43 234.0,251.19 246.5,258.92 259.0,230.17 271.5,235.42 284.0,160.34 296.5,139.03 309.0,140.54 321.5,134.49 334.0,140.03 346.5,137.68 359.0,139.64 371.5,141.79 384.0,138.23 396.5,139.41 409.0,136.35 421.5,145.60 434.0,140.42 446.5,140.78 459.0,148.53 471.5,138.68 484.0,139.74 496.5,145.79 509.0,136.60 521.5,134.66 534.0,138.78 546.5,142.91 559.0,136.97 571.5,136.87 584.0,138.82 596.5,143.15 609.0,146.31 621.5,139.48 634.0,151.56 646.5,146.35 659.0,145.91" stroke="#BA5521" fill="none" stroke-width="3.4"/>
+<line x1="734" x2="773" y1="235" y2="235" stroke="#BA5521" stroke-width="5"/>
+<text x="787" y="242" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#BA5521" text-anchor="start">R2</text>
+<text x="850" y="242" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#162C45" text-anchor="start">5.97 searches / item</text>
+<text x="735" y="274" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#486077" text-anchor="start">397 forced final answers</text>
+<polyline points="109.0,328.29 121.5,336.53 134.0,302.06 146.5,323.81 159.0,334.72 171.5,320.98 184.0,312.47 196.5,319.82 209.0,332.61 221.5,315.51 234.0,317.02 246.5,314.64 259.0,312.60 271.5,304.84 284.0,329.37 296.5,315.97 309.0,333.82 321.5,306.80 334.0,320.26 346.5,303.23 359.0,309.39 371.5,307.48 384.0,328.10 396.5,321.29 409.0,301.64 421.5,328.22 434.0,313.97 446.5,318.83 459.0,332.57 471.5,311.53 484.0,315.53 496.5,326.93 509.0,308.73 521.5,298.48 534.0,308.85 546.5,324.82 559.0,326.54 571.5,302.98 584.0,323.64 596.5,321.38 609.0,315.15 621.5,331.90 634.0,324.96 646.5,322.55 659.0,332.39" stroke="#00796E" fill="none" stroke-width="3.4"/>
+<line x1="734" x2="773" y1="331" y2="331" stroke="#00796E" stroke-width="5"/>
+<text x="787" y="338" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#00796E" text-anchor="start">R3</text>
+<text x="850" y="338" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#162C45" text-anchor="start">1.64 searches / item</text>
+<text x="735" y="370" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#486077" text-anchor="start">14 forced final answers</text>
+</g>
+<text x="42" y="451" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#486077" text-anchor="start">R1 has no recovery pass. R2 and R3 share inference settings. Search counts include the initial lookup.</text>
+</svg>

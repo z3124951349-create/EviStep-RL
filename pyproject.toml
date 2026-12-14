@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "evistep-rl"
+version = "0.1.0"
+description = "EviStep-RL: Working-Memory Evidence Folding & Information-Gain Step Credit Assignment for Multi-Turn Agentic RL"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "Apache-2.0"}
+dependencies = [
+    "torch>=2.6.0",
+    "transformers>=4.51.0",
+    "vllm>=0.8.5",
+    "faiss-cpu>=1.9.0",
+    "pyarrow>=16.0.0",
+    "numpy>=1.26.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["evistep*", "eval*"]
+
+[tool.ruff]
+line-length = 115
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]

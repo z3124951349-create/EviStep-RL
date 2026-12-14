@@ -1,0 +1,13 @@
+- name: evistep_agent
+  _target_: evistep.flow.evistep_agent_loop.EviStepAgentLoop
+  max_steps: 5
+  max_parallel_calls: 4
+  force_first_search: true
+  memory_mode: mmr_fold
+  max_memory_chars: 3600
+  chunk_chars: 800
+  protocol_mode: recovery_fsm
+  step_shaping: true
+  reward_mode: hybrid_f1
+  enable_thinking: false
+  embedding_devices: cpu

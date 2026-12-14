@@ -1,0 +1,50 @@
+[
+  {
+    "temperature": 1.0,
+    "path": "legacy_bf16",
+    "tokens": 2395,
+    "mae": 0.01408,
+    "p99_abs_err": 0.216509,
+    "out_of_clip_20pct": 0.012526
+  },
+  {
+    "temperature": 1.0,
+    "path": "bf16_div_fp32_softmax",
+    "tokens": 2395,
+    "mae": 0.01407,
+    "p99_abs_err": 0.218514,
+    "out_of_clip_20pct": 0.012526
+  },
+  {
+    "temperature": 1.0,
+    "path": "fp32_sampler_aligned",
+    "tokens": 2395,
+    "mae": 0.01408,
+    "p99_abs_err": 0.216509,
+    "out_of_clip_20pct": 0.012526
+  },
+  {
+    "temperature": 0.7,
+    "path": "legacy_bf16",
+    "tokens": 2347,
+    "mae": 0.017321,
+    "p99_abs_err": 0.269923,
+    "out_of_clip_20pct": 0.020026
+  },
+  {
+    "temperature": 0.7,
+    "path": "bf16_div_fp32_softmax",
+    "tokens": 2347,
+    "mae": 0.017317,
+    "p99_abs_err": 0.268761,
+    "out_of_clip_20pct": 0.020026
+  },
+  {
+    "temperature": 0.7,
+    "path": "fp32_sampler_aligned",
+    "tokens": 2347,
+    "mae": 0.014409,
+    "p99_abs_err": 0.276289,
+    "out_of_clip_20pct": 0.020452
+  }
+]

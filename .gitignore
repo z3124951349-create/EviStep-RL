@@ -1,0 +1,28 @@
+# Python & virtualenvs
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+
+# Vendored / runtime artifacts & datasets (tracked via SHA-256 manifests)
+vendor_legacy/
+vendor_fp32/
+artifacts/
+data/*
+!data/split_manifest.json
+!data/inputs.sha256
+checkpoints/
+logs/
+/runs/eval/
+runs/**/*_predictions.json
+runs/diag/step0_rollouts.jsonl
+/vendor*/
+/runs/private/
+/runs/live/
+/runs/export/
+/outputs/
+.env*
+*.pt
+*.safetensors
+.pytest_cache/
+.ruff_cache/

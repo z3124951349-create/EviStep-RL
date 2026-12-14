@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 568" width="1160" height="568" role="img">
+<title>Frozen-policy controls and remaining accuracy differences</title><rect width="1160" height="568" fill="#FFFFFF"/>
+<text x="40" y="42" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#00796E" text-anchor="start">EviStep-RL    /    Qwen3-4B-Instruct-2507</text>
+<text x="40" y="86" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#162C45" text-anchor="start">How much of the accuracy gain comes from the answer protocol?</text>
+<text x="40" y="122" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#486077" text-anchor="start">2WikiMultiHopQA   ·   400 matched questions   ·   exact match (%)</text>
+<g id="protocol">
+<text x="42" y="164" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#00796E" text-anchor="start">R1</text>
+<text x="117" y="164" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" fill="#162C45" text-anchor="start">Original GRPO</text>
+<rect x="412" y="145" width="327.75" height="24" rx="3" fill="#00796E"/>
+<text x="758" y="164" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#00796E" text-anchor="start">14.25%</text>
+<text x="42" y="210" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#00796E" text-anchor="start">R1S</text>
+<text x="117" y="210" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" fill="#162C45" text-anchor="start">Add final answer pass</text>
+<rect x="412" y="191" width="442.75" height="24" rx="3" fill="#00796E"/>
+<text x="873" y="210" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#00796E" text-anchor="start">19.25%</text>
+<text x="42" y="256" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#00796E" text-anchor="start">R1M</text>
+<text x="117" y="256" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" fill="#162C45" text-anchor="start">Match memory + recovery</text>
+<rect x="412" y="237" width="471.50" height="24" rx="3" fill="#00796E"/>
+<text x="902" y="256" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#00796E" text-anchor="start">20.50%</text>
+<text x="42" y="302" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#355CAC" text-anchor="start">R3</text>
+<text x="117" y="302" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" fill="#162C45" text-anchor="start">Change trained weights</text>
+<rect x="412" y="283" width="534.75" height="24" rx="3" fill="#355CAC"/>
+<text x="965" y="302" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#355CAC" text-anchor="start">23.25%</text>
+</g>
+<text x="42" y="341" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#486077" text-anchor="start">First three rows use identical weights. The last two use identical inference settings.</text>
+<line x1="40" x2="1115" y1="362" y2="362" stroke="#DBE3E9" stroke-width="2"/>
+<g id="paired-differences">
+<text x="40" y="400" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#162C45" text-anchor="start">R3 minus R1M   /   paired EM change in percentage points</text>
+<text x="42" y="440" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#486077" text-anchor="start">HotpotQA</text>
+<text x="42" y="482" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#355CAC" text-anchor="start">+2.00</text>
+<text x="156" y="480" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#162C45" text-anchor="start">[-0.25, +4.25]</text>
+<text x="411" y="440" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#486077" text-anchor="start">2WikiMultiHopQA</text>
+<text x="411" y="482" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#355CAC" text-anchor="start">+2.75</text>
+<text x="525" y="480" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#162C45" text-anchor="start">[-1.00, +6.50]</text>
+<text x="780" y="440" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#486077" text-anchor="start">MuSiQue</text>
+<text x="780" y="482" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#355CAC" text-anchor="start">+0.25</text>
+<text x="894" y="480" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#162C45" text-anchor="start">[-1.75, +2.25]</text>
+</g>
+<text x="40" y="535" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#486077" text-anchor="start">95% paired bootstrap intervals cover question sampling only. All three include zero.</text>
+</svg>

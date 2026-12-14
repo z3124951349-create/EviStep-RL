@@ -1,0 +1,151 @@
+{
+  "combined_hotpotqa": {
+    "R0M": {
+      "n": 800,
+      "correct": 385,
+      "em": 0.48125,
+      "calls": 1.36625,
+      "synthesized": 20
+    },
+    "R1M": {
+      "n": 800,
+      "correct": 432,
+      "em": 0.54,
+      "calls": 1.40875,
+      "synthesized": 21
+    },
+    "R2": {
+      "n": 800,
+      "correct": 425,
+      "em": 0.53125,
+      "calls": 5.98125,
+      "synthesized": 792
+    },
+    "R3": {
+      "n": 800,
+      "correct": 437,
+      "em": 0.54625,
+      "calls": 1.60375,
+      "synthesized": 33
+    }
+  },
+  "shaping": {
+    "n": 400,
+    "correct": 208,
+    "em": 0.52,
+    "f1": 0.6425042,
+    "calls": 1.3275,
+    "duplicates": 30,
+    "synthesized": 6,
+    "tokens_per_question": 1761.9475,
+    "train_tokens": 360138
+  },
+  "full": {
+    "n": 400,
+    "correct": 209,
+    "em": 0.5225,
+    "f1": 0.6471964,
+    "calls": 1.305,
+    "duplicates": 29,
+    "synthesized": 7,
+    "tokens_per_question": 1749.25,
+    "train_tokens": 353138
+  },
+  "full_minus_shaping": {
+    "wins": 6,
+    "losses": 5,
+    "delta_pp": 0.25,
+    "p": 1.0,
+    "ci95_pp": [
+      -1.5,
+      1.75
+    ]
+  },
+  "frozen": {
+    "R0M": {
+      "n": 400,
+      "correct": 200,
+      "em": 0.5,
+      "f1": 0.6251792,
+      "calls": 1.2525,
+      "duplicates": 26,
+      "synthesized": 5,
+      "tokens_per_question": 1667.8425,
+      "train_tokens": null
+    },
+    "R1M": {
+      "n": 400,
+      "correct": 225,
+      "em": 0.5625,
+      "f1": 0.6741758,
+      "calls": 1.365,
+      "duplicates": 31,
+      "synthesized": 9,
+      "tokens_per_question": 1867.8125,
+      "train_tokens": null
+    },
+    "R2": {
+      "n": 400,
+      "correct": 218,
+      "em": 0.545,
+      "f1": 0.6618484,
+      "calls": 5.99,
+      "duplicates": 1376,
+      "synthesized": 395,
+      "tokens_per_question": 8435.63,
+      "train_tokens": null
+    },
+    "R3": {
+      "n": 400,
+      "correct": 222,
+      "em": 0.555,
+      "f1": 0.6751292,
+      "calls": 1.5675,
+      "duplicates": 55,
+      "synthesized": 19,
+      "tokens_per_question": 2056.44,
+      "train_tokens": null
+    }
+  },
+  "comparisons": [
+    {
+      "a": "R0M",
+      "b": "R3",
+      "wins": 37,
+      "losses": 15,
+      "delta_pp": 5.5,
+      "p": 0.003185253447776759,
+      "ci95_pp": [
+        2.0,
+        9.0
+      ],
+      "holm": 0.009555760343330277
+    },
+    {
+      "a": "R1M",
+      "b": "R3",
+      "wins": 13,
+      "losses": 16,
+      "delta_pp": -0.75,
+      "p": 0.711071103811264,
+      "ci95_pp": [
+        -3.5,
+        2.0
+      ],
+      "holm": 1
+    },
+    {
+      "a": "R2",
+      "b": "R3",
+      "wins": 30,
+      "losses": 26,
+      "delta_pp": 1.0,
+      "p": 0.6888797607233396,
+      "ci95_pp": [
+        -2.75,
+        4.5
+      ],
+      "holm": 1
+    }
+  ]
+}

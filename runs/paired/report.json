@@ -1,0 +1,1049 @@
+{
+  "fingerprints": {
+    "hotpotqa": "b15bb7a1a63e59cd018adfb041972f2c4f353d17023b35c0c67827e8152ab5e0",
+    "2wikimultihopqa": "fa216e6522c2cedf40c5c18e69cd257ee43e835486bfdb4497991d46d39c83c1",
+    "musique": "28a2ef82a33c3aac246dd6b6d26ffe932f61c6cf3124c6f72ef8334359aa732c"
+  },
+  "arms": {
+    "R0": {
+      "hotpotqa": {
+        "n": 400,
+        "correct": 163,
+        "em": 0.4075,
+        "f1": 0.5496329,
+        "searches": 665,
+        "calls": 1.6625,
+        "duplicates": 122,
+        "duplicate_rate": 0.4603774,
+        "synthesized": 0,
+        "empty": 37,
+        "total_tokens": null
+      },
+      "2wikimultihopqa": {
+        "n": 400,
+        "correct": 44,
+        "em": 0.11,
+        "f1": 0.1476984,
+        "searches": 1799,
+        "calls": 4.4975,
+        "duplicates": 886,
+        "duplicate_rate": 0.6333095,
+        "synthesized": 0,
+        "empty": 193,
+        "total_tokens": null
+      },
+      "musique": {
+        "n": 400,
+        "correct": 25,
+        "em": 0.0625,
+        "f1": 0.1106149,
+        "searches": 1283,
+        "calls": 3.2075,
+        "duplicates": 467,
+        "duplicate_rate": 0.5288788,
+        "synthesized": 0,
+        "empty": 141,
+        "total_tokens": null
+      }
+    },
+    "R0M": {
+      "hotpotqa": {
+        "n": 400,
+        "correct": 185,
+        "em": 0.4625,
+        "f1": 0.6109305,
+        "searches": 592,
+        "calls": 1.48,
+        "duplicates": 57,
+        "duplicate_rate": 0.296875,
+        "synthesized": 15,
+        "empty": 0,
+        "total_tokens": null
+      },
+      "2wikimultihopqa": {
+        "n": 400,
+        "correct": 74,
+        "em": 0.185,
+        "f1": 0.2415188,
+        "searches": 1489,
+        "calls": 3.7225,
+        "duplicates": 555,
+        "duplicate_rate": 0.5096419,
+        "synthesized": 122,
+        "empty": 0,
+        "total_tokens": null
+      },
+      "musique": {
+        "n": 400,
+        "correct": 38,
+        "em": 0.095,
+        "f1": 0.1526901,
+        "searches": 1060,
+        "calls": 2.65,
+        "duplicates": 254,
+        "duplicate_rate": 0.3848485,
+        "synthesized": 81,
+        "empty": 0,
+        "total_tokens": null
+      }
+    },
+    "R1": {
+      "hotpotqa": {
+        "n": 400,
+        "correct": 193,
+        "em": 0.4825,
+        "f1": 0.6046251,
+        "searches": 662,
+        "calls": 1.655,
+        "duplicates": 114,
+        "duplicate_rate": 0.4351145,
+        "synthesized": 0,
+        "empty": 34,
+        "total_tokens": null
+      },
+      "2wikimultihopqa": {
+        "n": 400,
+        "correct": 57,
+        "em": 0.1425,
+        "f1": 0.1845118,
+        "searches": 1665,
+        "calls": 4.1625,
+        "duplicates": 722,
+        "duplicate_rate": 0.570751,
+        "synthesized": 0,
+        "empty": 198,
+        "total_tokens": null
+      },
+      "musique": {
+        "n": 400,
+        "correct": 34,
+        "em": 0.085,
+        "f1": 0.1344842,
+        "searches": 1336,
+        "calls": 3.34,
+        "duplicates": 450,
+        "duplicate_rate": 0.4807692,
+        "synthesized": 0,
+        "empty": 146,
+        "total_tokens": null
+      }
+    },
+    "R1S": {
+      "hotpotqa": {
+        "n": 400,
+        "correct": 196,
+        "em": 0.49,
+        "f1": 0.6227917,
+        "searches": 662,
+        "calls": 1.655,
+        "duplicates": 114,
+        "duplicate_rate": 0.4351145,
+        "synthesized": 34,
+        "empty": 0,
+        "total_tokens": 935090
+      },
+      "2wikimultihopqa": {
+        "n": 400,
+        "correct": 77,
+        "em": 0.1925,
+        "f1": 0.2440169,
+        "searches": 1665,
+        "calls": 4.1625,
+        "duplicates": 722,
+        "duplicate_rate": 0.570751,
+        "synthesized": 198,
+        "empty": 0,
+        "total_tokens": 2490282
+      },
+      "musique": {
+        "n": 400,
+        "correct": 36,
+        "em": 0.09,
+        "f1": 0.1451223,
+        "searches": 1336,
+        "calls": 3.34,
+        "duplicates": 450,
+        "duplicate_rate": 0.4807692,
+        "synthesized": 146,
+        "empty": 0,
+        "total_tokens": 1985103
+      }
+    },
+    "R1M": {
+      "hotpotqa": {
+        "n": 400,
+        "correct": 207,
+        "em": 0.5175,
+        "f1": 0.6574424,
+        "searches": 581,
+        "calls": 1.4525,
+        "duplicates": 46,
+        "duplicate_rate": 0.2541436,
+        "synthesized": 12,
+        "empty": 0,
+        "total_tokens": 814728
+      },
+      "2wikimultihopqa": {
+        "n": 400,
+        "correct": 82,
+        "em": 0.205,
+        "f1": 0.2546248,
+        "searches": 1514,
+        "calls": 3.785,
+        "duplicates": 537,
+        "duplicate_rate": 0.4820467,
+        "synthesized": 139,
+        "empty": 0,
+        "total_tokens": 2322471
+      },
+      "musique": {
+        "n": 400,
+        "correct": 43,
+        "em": 0.1075,
+        "f1": 0.1621341,
+        "searches": 1092,
+        "calls": 2.73,
+        "duplicates": 243,
+        "duplicate_rate": 0.3511561,
+        "synthesized": 87,
+        "empty": 0,
+        "total_tokens": 1659592
+      }
+    },
+    "R2": {
+      "hotpotqa": {
+        "n": 400,
+        "correct": 207,
+        "em": 0.5175,
+        "f1": 0.6619697,
+        "searches": 2389,
+        "calls": 5.9725,
+        "duplicates": 1351,
+        "duplicate_rate": 0.6792358,
+        "synthesized": 397,
+        "empty": 0,
+        "total_tokens": null
+      },
+      "2wikimultihopqa": {
+        "n": 400,
+        "correct": 68,
+        "em": 0.17,
+        "f1": 0.194297,
+        "searches": 2664,
+        "calls": 6.66,
+        "duplicates": 1263,
+        "duplicate_rate": 0.5578622,
+        "synthesized": 391,
+        "empty": 0,
+        "total_tokens": null
+      },
+      "musique": {
+        "n": 400,
+        "correct": 37,
+        "em": 0.0925,
+        "f1": 0.1394647,
+        "searches": 2403,
+        "calls": 6.0075,
+        "duplicates": 1000,
+        "duplicate_rate": 0.4992511,
+        "synthesized": 395,
+        "empty": 0,
+        "total_tokens": null
+      }
+    },
+    "R3": {
+      "hotpotqa": {
+        "n": 400,
+        "correct": 215,
+        "em": 0.5375,
+        "f1": 0.6650368,
+        "searches": 656,
+        "calls": 1.64,
+        "duplicates": 56,
+        "duplicate_rate": 0.21875,
+        "synthesized": 14,
+        "empty": 0,
+        "total_tokens": null
+      },
+      "2wikimultihopqa": {
+        "n": 400,
+        "correct": 93,
+        "em": 0.2325,
+        "f1": 0.2790085,
+        "searches": 1601,
+        "calls": 4.0025,
+        "duplicates": 527,
+        "duplicate_rate": 0.438801,
+        "synthesized": 129,
+        "empty": 0,
+        "total_tokens": null
+      },
+      "musique": {
+        "n": 400,
+        "correct": 44,
+        "em": 0.11,
+        "f1": 0.170531,
+        "searches": 1306,
+        "calls": 3.265,
+        "duplicates": 285,
+        "duplicate_rate": 0.3145695,
+        "synthesized": 107,
+        "empty": 0,
+        "total_tokens": null
+      }
+    },
+    "B8": {
+      "hotpotqa": {
+        "n": 400,
+        "correct": 125,
+        "em": 0.3125,
+        "f1": 0.442131,
+        "searches": 468,
+        "calls": 1.17,
+        "duplicates": 27,
+        "duplicate_rate": 0.3970588,
+        "synthesized": 0,
+        "empty": 4,
+        "total_tokens": null
+      },
+      "2wikimultihopqa": {
+        "n": 400,
+        "correct": 35,
+        "em": 0.0875,
+        "f1": 0.1473643,
+        "searches": 659,
+        "calls": 1.6475,
+        "duplicates": 103,
+        "duplicate_rate": 0.3976834,
+        "synthesized": 0,
+        "empty": 14,
+        "total_tokens": null
+      },
+      "musique": {
+        "n": 400,
+        "correct": 13,
+        "em": 0.0325,
+        "f1": 0.0722931,
+        "searches": 709,
+        "calls": 1.7725,
+        "duplicates": 155,
+        "duplicate_rate": 0.5016181,
+        "synthesized": 0,
+        "empty": 26,
+        "total_tokens": null
+      }
+    },
+    "R4": {
+      "hotpotqa": {
+        "n": 400,
+        "correct": 204,
+        "em": 0.51,
+        "f1": 0.631382,
+        "searches": 488,
+        "calls": 1.22,
+        "duplicates": 22,
+        "duplicate_rate": 0.25,
+        "synthesized": 4,
+        "empty": 0,
+        "total_tokens": null
+      },
+      "2wikimultihopqa": {
+        "n": 400,
+        "correct": 99,
+        "em": 0.2475,
+        "f1": 0.299214,
+        "searches": 827,
+        "calls": 2.0675,
+        "duplicates": 200,
+        "duplicate_rate": 0.4683841,
+        "synthesized": 36,
+        "empty": 0,
+        "total_tokens": null
+      },
+      "musique": {
+        "n": 400,
+        "correct": 35,
+        "em": 0.0875,
+        "f1": 0.1509022,
+        "searches": 889,
+        "calls": 2.2225,
+        "duplicates": 198,
+        "duplicate_rate": 0.404908,
+        "synthesized": 43,
+        "empty": 0,
+        "total_tokens": null
+      }
+    }
+  },
+  "training": {
+    "R1": {
+      "steps": 45,
+      "mean_tokens": 270601.68888888886
+    },
+    "R2": {
+      "steps": 45,
+      "mean_tokens": 857787.3777777777
+    },
+    "R3": {
+      "steps": 45,
+      "mean_tokens": 263878.6
+    },
+    "R4": {
+      "steps": 36,
+      "mean_tokens": 184133.63888888888
+    }
+  },
+  "comparisons": {
+    "historical": [
+      {
+        "a": "R0",
+        "b": "R0M",
+        "split": "hotpotqa",
+        "wins": 29,
+        "losses": 7,
+        "delta_pp": 5.5,
+        "p": 0.00031255115754902363,
+        "ci95_pp": [
+          2.5,
+          8.25
+        ],
+        "wins_from_empty": 13,
+        "holm": 0.0062510231509804726
+      },
+      {
+        "a": "R0",
+        "b": "R0M",
+        "split": "2wikimultihopqa",
+        "wins": 38,
+        "losses": 8,
+        "delta_pp": 7.5,
+        "p": 9.24769992138863e-06,
+        "ci95_pp": [
+          4.25,
+          10.75
+        ],
+        "wins_from_empty": 28,
+        "holm": 0.0002126970981919385
+      },
+      {
+        "a": "R0",
+        "b": "R0M",
+        "split": "musique",
+        "wins": 14,
+        "losses": 1,
+        "delta_pp": 3.25,
+        "p": 0.0009765625,
+        "ci95_pp": [
+          1.5,
+          5.25
+        ],
+        "wins_from_empty": 8,
+        "holm": 0.017872806536615826
+      },
+      {
+        "a": "R0",
+        "b": "R1",
+        "split": "hotpotqa",
+        "wins": 35,
+        "losses": 5,
+        "delta_pp": 7.5,
+        "p": 1.382612026645802e-06,
+        "ci95_pp": [
+          4.5,
+          10.5
+        ],
+        "wins_from_empty": 2,
+        "holm": 3.594791269279085e-05
+      },
+      {
+        "a": "R0",
+        "b": "R1",
+        "split": "2wikimultihopqa",
+        "wins": 27,
+        "losses": 14,
+        "delta_pp": 3.25,
+        "p": 0.05958388801809633,
+        "ci95_pp": [
+          0.25,
+          6.25
+        ],
+        "wins_from_empty": 12,
+        "holm": 0.6554227681990596
+      },
+      {
+        "a": "R0",
+        "b": "R1",
+        "split": "musique",
+        "wins": 11,
+        "losses": 2,
+        "delta_pp": 2.25,
+        "p": 0.0224609375,
+        "ci95_pp": [
+          0.5,
+          4.0
+        ],
+        "wins_from_empty": 2,
+        "holm": 0.314453125
+      },
+      {
+        "a": "R0",
+        "b": "R3",
+        "split": "hotpotqa",
+        "wins": 57,
+        "losses": 5,
+        "delta_pp": 13.0,
+        "p": 3.0655256978706635e-12,
+        "ci95_pp": [
+          9.5,
+          16.5
+        ],
+        "wins_from_empty": 15,
+        "holm": 8.583471954037858e-11
+      },
+      {
+        "a": "R0",
+        "b": "R3",
+        "split": "2wikimultihopqa",
+        "wins": 60,
+        "losses": 11,
+        "delta_pp": 12.25,
+        "p": 2.633328534504438e-09,
+        "ci95_pp": [
+          8.25,
+          16.25
+        ],
+        "wins_from_empty": 35,
+        "holm": 7.109987043161983e-08
+      },
+      {
+        "a": "R0",
+        "b": "R3",
+        "split": "musique",
+        "wins": 20,
+        "losses": 1,
+        "delta_pp": 4.75,
+        "p": 2.09808349609375e-05,
+        "ci95_pp": [
+          2.75,
+          7.0
+        ],
+        "wins_from_empty": 6,
+        "holm": 0.0004405975341796875
+      },
+      {
+        "a": "R0M",
+        "b": "R2",
+        "split": "hotpotqa",
+        "wins": 36,
+        "losses": 14,
+        "delta_pp": 5.5,
+        "p": 0.0026021714567221466,
+        "ci95_pp": [
+          2.25,
+          9.0
+        ],
+        "wins_from_empty": 0,
+        "holm": 0.041634743307554345
+      },
+      {
+        "a": "R0M",
+        "b": "R2",
+        "split": "2wikimultihopqa",
+        "wins": 22,
+        "losses": 28,
+        "delta_pp": -1.5,
+        "p": 0.47988766169832786,
+        "ci95_pp": [
+          -5.0,
+          2.0
+        ],
+        "wins_from_empty": 0,
+        "holm": 1
+      },
+      {
+        "a": "R0M",
+        "b": "R2",
+        "split": "musique",
+        "wins": 4,
+        "losses": 5,
+        "delta_pp": -0.25,
+        "p": 1.0,
+        "ci95_pp": [
+          -1.75,
+          1.25
+        ],
+        "wins_from_empty": 0,
+        "holm": 1
+      },
+      {
+        "a": "R0M",
+        "b": "R3",
+        "split": "hotpotqa",
+        "wins": 36,
+        "losses": 6,
+        "delta_pp": 7.5,
+        "p": 2.8288777684792876e-06,
+        "ci95_pp": [
+          4.5,
+          10.75
+        ],
+        "wins_from_empty": 0,
+        "holm": 7.072194421198219e-05
+      },
+      {
+        "a": "R0M",
+        "b": "R3",
+        "split": "2wikimultihopqa",
+        "wins": 39,
+        "losses": 20,
+        "delta_pp": 4.75,
+        "p": 0.018337087779101986,
+        "ci95_pp": [
+          1.0,
+          8.5
+        ],
+        "wins_from_empty": 0,
+        "holm": 0.2750563166865298
+      },
+      {
+        "a": "R0M",
+        "b": "R3",
+        "split": "musique",
+        "wins": 10,
+        "losses": 4,
+        "delta_pp": 1.5,
+        "p": 0.1795654296875,
+        "ci95_pp": [
+          -0.25,
+          3.25
+        ],
+        "wins_from_empty": 0,
+        "holm": 1
+      },
+      {
+        "a": "R1",
+        "b": "R2",
+        "split": "hotpotqa",
+        "wins": 29,
+        "losses": 15,
+        "delta_pp": 3.5,
+        "p": 0.048766765904474596,
+        "ci95_pp": [
+          0.25,
+          6.5
+        ],
+        "wins_from_empty": 13,
+        "holm": 0.5852011908536952
+      },
+      {
+        "a": "R1",
+        "b": "R2",
+        "split": "2wikimultihopqa",
+        "wins": 29,
+        "losses": 18,
+        "delta_pp": 2.75,
+        "p": 0.14386508844054902,
+        "ci95_pp": [
+          -0.5,
+          6.0
+        ],
+        "wins_from_empty": 20,
+        "holm": 1
+      },
+      {
+        "a": "R1",
+        "b": "R2",
+        "split": "musique",
+        "wins": 10,
+        "losses": 7,
+        "delta_pp": 0.75,
+        "p": 0.629058837890625,
+        "ci95_pp": [
+          -1.25,
+          2.75
+        ],
+        "wins_from_empty": 4,
+        "holm": 1
+      },
+      {
+        "a": "R2",
+        "b": "R3",
+        "split": "hotpotqa",
+        "wins": 21,
+        "losses": 13,
+        "delta_pp": 2.0,
+        "p": 0.22948101302608848,
+        "ci95_pp": [
+          -0.75,
+          4.75
+        ],
+        "wins_from_empty": 0,
+        "holm": 1
+      },
+      {
+        "a": "R2",
+        "b": "R3",
+        "split": "2wikimultihopqa",
+        "wins": 41,
+        "losses": 16,
+        "delta_pp": 6.25,
+        "p": 0.0012635594724354632,
+        "ci95_pp": [
+          2.5,
+          9.75
+        ],
+        "wins_from_empty": 0,
+        "holm": 0.021480511031402874
+      },
+      {
+        "a": "R2",
+        "b": "R3",
+        "split": "musique",
+        "wins": 10,
+        "losses": 3,
+        "delta_pp": 1.75,
+        "p": 0.09228515625,
+        "ci95_pp": [
+          0.0,
+          3.5
+        ],
+        "wins_from_empty": 0,
+        "holm": 0.83056640625
+      },
+      {
+        "a": "R1",
+        "b": "R3",
+        "split": "hotpotqa",
+        "wins": 32,
+        "losses": 10,
+        "delta_pp": 5.5,
+        "p": 0.0009406740282429382,
+        "ci95_pp": [
+          2.5,
+          8.5
+        ],
+        "wins_from_empty": 13,
+        "holm": 0.017872806536615826
+      },
+      {
+        "a": "R1",
+        "b": "R3",
+        "split": "2wikimultihopqa",
+        "wins": 53,
+        "losses": 17,
+        "delta_pp": 9.0,
+        "p": 1.919969240032143e-05,
+        "ci95_pp": [
+          5.0,
+          12.75
+        ],
+        "wins_from_empty": 32,
+        "holm": 0.00042239323280707144
+      },
+      {
+        "a": "R1",
+        "b": "R3",
+        "split": "musique",
+        "wins": 14,
+        "losses": 4,
+        "delta_pp": 2.5,
+        "p": 0.0308837890625,
+        "ci95_pp": [
+          0.5,
+          4.75
+        ],
+        "wins_from_empty": 5,
+        "holm": 0.4014892578125
+      },
+      {
+        "a": "B8",
+        "b": "R4",
+        "split": "hotpotqa",
+        "wins": 86,
+        "losses": 7,
+        "delta_pp": 19.75,
+        "p": 2.078229307846884e-18,
+        "ci95_pp": [
+          15.5,
+          24.25
+        ],
+        "wins_from_empty": 1,
+        "holm": 6.234687923540651e-17
+      },
+      {
+        "a": "B8",
+        "b": "R4",
+        "split": "2wikimultihopqa",
+        "wins": 73,
+        "losses": 9,
+        "delta_pp": 16.0,
+        "p": 1.3767370902215938e-13,
+        "ci95_pp": [
+          12.0,
+          20.25
+        ],
+        "wins_from_empty": 3,
+        "holm": 3.992537561642622e-12
+      },
+      {
+        "a": "B8",
+        "b": "R4",
+        "split": "musique",
+        "wins": 23,
+        "losses": 1,
+        "delta_pp": 5.5,
+        "p": 2.9802322387695312e-06,
+        "ci95_pp": [
+          3.25,
+          7.75
+        ],
+        "wins_from_empty": 1,
+        "holm": 7.152557373046875e-05
+      },
+      {
+        "a": "R3",
+        "b": "R4",
+        "split": "hotpotqa",
+        "wins": 13,
+        "losses": 24,
+        "delta_pp": -2.75,
+        "p": 0.09887174959294498,
+        "ci95_pp": [
+          -5.75,
+          0.25
+        ],
+        "wins_from_empty": 0,
+        "holm": 0.83056640625
+      },
+      {
+        "a": "R3",
+        "b": "R4",
+        "split": "2wikimultihopqa",
+        "wins": 41,
+        "losses": 35,
+        "delta_pp": 1.5,
+        "p": 0.5665734423986847,
+        "ci95_pp": [
+          -2.75,
+          5.75
+        ],
+        "wins_from_empty": 0,
+        "holm": 1
+      },
+      {
+        "a": "R3",
+        "b": "R4",
+        "split": "musique",
+        "wins": 6,
+        "losses": 15,
+        "delta_pp": -2.25,
+        "p": 0.0783538818359375,
+        "ci95_pp": [
+          -4.5,
+          0.0
+        ],
+        "wins_from_empty": 0,
+        "holm": 0.783538818359375
+      }
+    ],
+    "followup": [
+      {
+        "a": "R1",
+        "b": "R1S",
+        "split": "hotpotqa",
+        "wins": 3,
+        "losses": 0,
+        "delta_pp": 0.75,
+        "p": 0.25,
+        "ci95_pp": [
+          0.0,
+          1.75
+        ],
+        "wins_from_empty": 3,
+        "holm": 1
+      },
+      {
+        "a": "R1",
+        "b": "R1S",
+        "split": "2wikimultihopqa",
+        "wins": 20,
+        "losses": 0,
+        "delta_pp": 5.0,
+        "p": 1.9073486328125e-06,
+        "ci95_pp": [
+          3.0,
+          7.25
+        ],
+        "wins_from_empty": 20,
+        "holm": 2.288818359375e-05
+      },
+      {
+        "a": "R1",
+        "b": "R1S",
+        "split": "musique",
+        "wins": 2,
+        "losses": 0,
+        "delta_pp": 0.5,
+        "p": 0.5,
+        "ci95_pp": [
+          0.0,
+          1.25
+        ],
+        "wins_from_empty": 2,
+        "holm": 1
+      },
+      {
+        "a": "R1S",
+        "b": "R1M",
+        "split": "hotpotqa",
+        "wins": 18,
+        "losses": 7,
+        "delta_pp": 2.75,
+        "p": 0.043285250663757324,
+        "ci95_pp": [
+          0.5,
+          5.0
+        ],
+        "wins_from_empty": 0,
+        "holm": 0.3462820053100586
+      },
+      {
+        "a": "R1S",
+        "b": "R1M",
+        "split": "2wikimultihopqa",
+        "wins": 28,
+        "losses": 23,
+        "delta_pp": 1.25,
+        "p": 0.5758493477318467,
+        "ci95_pp": [
+          -2.25,
+          4.75
+        ],
+        "wins_from_empty": 0,
+        "holm": 1
+      },
+      {
+        "a": "R1S",
+        "b": "R1M",
+        "split": "musique",
+        "wins": 9,
+        "losses": 2,
+        "delta_pp": 1.75,
+        "p": 0.0654296875,
+        "ci95_pp": [
+          0.25,
+          3.5
+        ],
+        "wins_from_empty": 0,
+        "holm": 0.4580078125
+      },
+      {
+        "a": "R1",
+        "b": "R1M",
+        "split": "hotpotqa",
+        "wins": 21,
+        "losses": 7,
+        "delta_pp": 3.5,
+        "p": 0.012540951371192932,
+        "ci95_pp": [
+          1.0,
+          6.0
+        ],
+        "wins_from_empty": 13,
+        "holm": 0.1171875
+      },
+      {
+        "a": "R1",
+        "b": "R1M",
+        "split": "2wikimultihopqa",
+        "wins": 40,
+        "losses": 15,
+        "delta_pp": 6.25,
+        "p": 0.0010158471941252856,
+        "ci95_pp": [
+          2.75,
+          9.75
+        ],
+        "wins_from_empty": 34,
+        "holm": 0.011174319135378141
+      },
+      {
+        "a": "R1",
+        "b": "R1M",
+        "split": "musique",
+        "wins": 10,
+        "losses": 1,
+        "delta_pp": 2.25,
+        "p": 0.01171875,
+        "ci95_pp": [
+          0.75,
+          4.0
+        ],
+        "wins_from_empty": 6,
+        "holm": 0.1171875
+      },
+      {
+        "a": "R1M",
+        "b": "R3",
+        "split": "hotpotqa",
+        "wins": 15,
+        "losses": 7,
+        "delta_pp": 2.0,
+        "p": 0.13380050659179688,
+        "ci95_pp": [
+          -0.25,
+          4.25
+        ],
+        "wins_from_empty": 0,
+        "holm": 0.8028030395507812
+      },
+      {
+        "a": "R1M",
+        "b": "R3",
+        "split": "2wikimultihopqa",
+        "wins": 35,
+        "losses": 24,
+        "delta_pp": 2.75,
+        "p": 0.19252645776146274,
+        "ci95_pp": [
+          -1.0,
+          6.5
+        ],
+        "wins_from_empty": 0,
+        "holm": 0.9626322888073137
+      },
+      {
+        "a": "R1M",
+        "b": "R3",
+        "split": "musique",
+        "wins": 8,
+        "losses": 7,
+        "delta_pp": 0.25,
+        "p": 1.0,
+        "ci95_pp": [
+          -1.75,
+          2.25
+        ],
+        "wins_from_empty": 0,
+        "holm": 1
+      }
+    ]
+  },
+  "protocol_check": {
+    "hotpotqa": {
+      "search_count_changes": 0,
+      "em_changes_without_synthesis": 0,
+      "correct_after_synthesis": 3
+    },
+    "2wikimultihopqa": {
+      "search_count_changes": 0,
+      "em_changes_without_synthesis": 0,
+      "correct_after_synthesis": 20
+    },
+    "musique": {
+      "search_count_changes": 0,
+      "em_changes_without_synthesis": 0,
+      "correct_after_synthesis": 2
+    }
+  }
+}

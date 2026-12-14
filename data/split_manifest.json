@@ -1,0 +1,8 @@
+{
+  "source": "data/raw_ms/hotpotqa/train.parquet",
+  "source_rows": 90447,
+  "source_sha256": "9009e04da147540cd4a13a118bcd9cf6bfab913ff796031952b49c63a75a453b",
+  "multihop_rows": 72475,
+  "multihop_sha256": "e72bb78327758c8c8383bce89ff940b58c8e361ee84821504909323bdb64520a",
+  "filter": "level in {'medium', 'hard'}, shuffled with seed=2026"
+}

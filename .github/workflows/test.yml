@@ -1,0 +1,31 @@
+name: Reproduce metrics
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      OMP_NUM_THREADS: "1"
+      OPENBLAS_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Recompute paired reports and figures
+        run: |
+          python -m eval.report --check
+          python -m eval.pilot_report --check
+          python -m eval.plot_results
+          git diff --exit-code -- assets
+          for file in scripts/*.sh; do bash -n "$file"; done
+      - name: Replay credit rules on CPU
+        run: |
+          python -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.10.0
+          python -m pip install numpy==2.2.6 ruff
+          ruff check evistep eval scripts tests
+          python -m unittest discover -s tests -v
